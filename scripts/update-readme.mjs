@@ -268,7 +268,7 @@ function renderBannerSvg(themeKey) {
 
     <!-- Grounding Meta Lines -->
     <text x="48" y="172" fill="${t.subtext}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">B.Sc. CSE (Software Engineering) @ AIUB  ·  Founder @ DevMuse Studio</text>
-    <text x="48" y="194" fill="${t.muted}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Head of Content @ Incredible Asia (150+ SEO Guides across 16+ Asian Countries)</text>
+    <text x="48" y="194" fill="${t.muted}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Head of Content @ Incredible Asia (150+ Guides)  ·  Editorial @ Epic FootSteps</text>
 
     <!-- Right-side Recognition Card -->
     <rect x="836" y="32" width="316" height="166" rx="10" fill="${t.surface}" stroke="${t.border}" stroke-width="1" />

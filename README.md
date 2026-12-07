@@ -13,6 +13,7 @@
   <a href="https://www.linkedin.com/in/mmht2002/"><img src="https://img.shields.io/badge/LinkedIn-mmht2002-0A66C2?style=flat-square&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mohaiminul.acc@gmail.com"><img src="https://img.shields.io/badge/Email-mohaiminul.acc%40gmail.com-1F2328?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://incredibleasia.org/"><img src="https://img.shields.io/badge/Editorial-Incredible%20Asia-0F766E?style=flat-square&logo=wordpress&logoColor=white" alt="Incredible Asia" /></a>
+  <a href="https://epicfootsteps.com/"><img src="https://img.shields.io/badge/Editorial-Epic%20FootSteps-B45309?style=flat-square&logo=wordpress&logoColor=white" alt="Epic FootSteps" /></a>
   <a href="https://buymeacoffee.com/MMHT2000"><img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" /></a>
 </p>
 
@@ -27,7 +28,7 @@ I am **MD. Mohaiminul Haque**, a 4th-year **Computer Science & Engineering** und
 I build full-stack web platforms, desktop applications (.NET / Java), mobile apps (Flutter), and applied machine learning systems — bridging software architecture with editorial publishing (**150+ published SEO travel guides** across 16+ Asian countries).
 
 - **Education:** B.Sc. in Computer Science & Engineering, Major in Software Engineering — **AIUB** (Jan 2023 – Apr 2027, Expected)
-- **Editorial & Publishing:** Head of Content at **[Incredible Asia](https://incredibleasia.org/)** (Nov 2022 – Present; 150+ SEO-optimized guides across 16+ Asian countries), contributor at **[Epic Footsteps](https://epicfootsteps.com/)**, and former Content Writer at **NextOn Digital** (Oct 2020 – Jan 2021)
+- **Editorial & Publishing:** Head of Content at **[Incredible Asia](https://incredibleasia.org/)** (Nov 2022 – Present; 150+ SEO-optimized guides across 16+ Asian countries), Editorial Contributor at **[Epic FootSteps](https://epicfootsteps.com/)**, and former Content Writer at **NextOn Digital** (Oct 2020 – Jan 2021)
 - **Product Studio:** Founder & Lead Software Engineer at **DevMuse Studio** (2024 – Present)
 - **Global Program:** Selected for **EricssonEdge Academia 2026** (1 of 1,000 students across 12 countries; module completed, accreditation pending)
 - **Focus Areas:** Full-stack TypeScript (Next.js / React / NestJS), C# (.NET), Python & Flask ML microservices, Flutter mobile systems, and low-level microprocessor tooling
@@ -106,7 +107,7 @@ I build full-stack web platforms, desktop applications (.NET / Java), mobile app
 
 <div align="center">
 
-**[Portfolio](https://mmht2000.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/mmht2002/)** · **[Incredible Asia](https://incredibleasia.org/)** · **[Buy Me a Coffee](https://buymeacoffee.com/MMHT2000)**
+**[Portfolio](https://mmht2000.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/mmht2002/)** · **[Incredible Asia](https://incredibleasia.org/)** · **[Epic FootSteps](https://epicfootsteps.com/)** · **[Buy Me a Coffee](https://buymeacoffee.com/MMHT2000)**
 
 <!-- AUTO-SYNC:START -->
 <sub>Auto-updated daily via GitHub Actions · Last synced: 2026-12-07 15:46 UTC</sub>
