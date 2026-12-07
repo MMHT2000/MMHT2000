@@ -1,0 +1,56 @@
+<svg width="1200" height="230" viewBox="0 0 1200 230" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MD. Mohaiminul Haque — Software Engineer, Head of Content, Applied ML Builder">
+  <defs>
+    <clipPath id="banner-clip">
+      <rect width="1200" height="230" rx="14" />
+    </clipPath>
+    <linearGradient id="accent-bar-dark" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="55%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="88%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#banner-clip)">
+    <rect width="1200" height="230" fill="#0d1117" />
+    <g opacity="0.55"><line x1="40" y1="0" x2="40" y2="230" stroke="#21262d" stroke-width="1" /><line x1="88" y1="0" x2="88" y2="230" stroke="#21262d" stroke-width="1" /><line x1="136" y1="0" x2="136" y2="230" stroke="#21262d" stroke-width="1" /><line x1="184" y1="0" x2="184" y2="230" stroke="#21262d" stroke-width="1" /><line x1="232" y1="0" x2="232" y2="230" stroke="#21262d" stroke-width="1" /><line x1="280" y1="0" x2="280" y2="230" stroke="#21262d" stroke-width="1" /><line x1="328" y1="0" x2="328" y2="230" stroke="#21262d" stroke-width="1" /><line x1="376" y1="0" x2="376" y2="230" stroke="#21262d" stroke-width="1" /><line x1="424" y1="0" x2="424" y2="230" stroke="#21262d" stroke-width="1" /><line x1="472" y1="0" x2="472" y2="230" stroke="#21262d" stroke-width="1" /><line x1="520" y1="0" x2="520" y2="230" stroke="#21262d" stroke-width="1" /><line x1="568" y1="0" x2="568" y2="230" stroke="#21262d" stroke-width="1" /><line x1="616" y1="0" x2="616" y2="230" stroke="#21262d" stroke-width="1" /><line x1="664" y1="0" x2="664" y2="230" stroke="#21262d" stroke-width="1" /><line x1="712" y1="0" x2="712" y2="230" stroke="#21262d" stroke-width="1" /><line x1="760" y1="0" x2="760" y2="230" stroke="#21262d" stroke-width="1" /><line x1="808" y1="0" x2="808" y2="230" stroke="#21262d" stroke-width="1" /><line x1="856" y1="0" x2="856" y2="230" stroke="#21262d" stroke-width="1" /><line x1="904" y1="0" x2="904" y2="230" stroke="#21262d" stroke-width="1" /><line x1="952" y1="0" x2="952" y2="230" stroke="#21262d" stroke-width="1" /><line x1="1000" y1="0" x2="1000" y2="230" stroke="#21262d" stroke-width="1" /><line x1="1048" y1="0" x2="1048" y2="230" stroke="#21262d" stroke-width="1" /><line x1="1096" y1="0" x2="1096" y2="230" stroke="#21262d" stroke-width="1" /><line x1="1144" y1="0" x2="1144" y2="230" stroke="#21262d" stroke-width="1" /><line x1="1192" y1="0" x2="1192" y2="230" stroke="#21262d" stroke-width="1" /><line x1="0" y1="38" x2="1200" y2="38" stroke="#21262d" stroke-width="1" /><line x1="0" y1="86" x2="1200" y2="86" stroke="#21262d" stroke-width="1" /><line x1="0" y1="134" x2="1200" y2="134" stroke="#21262d" stroke-width="1" /><line x1="0" y1="182" x2="1200" y2="182" stroke="#21262d" stroke-width="1" /></g>
+    <rect width="1200" height="230" fill="url(#glow-dark)" />
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accent-bar-dark)" />
+
+    <!-- Eyebrow tag -->
+    <rect x="48" y="32" width="286" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="66" cy="45" r="4" fill="#38bdf8" />
+    <text x="80" y="49.5" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.7">DHAKA, BANGLADESH  ·  @MMHT2000</text>
+
+    <!-- Primary Display Name -->
+    <text x="48" y="106" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">MD. Mohaiminul Haque</text>
+
+    <!-- Role Subtitle -->
+    <text x="48" y="138" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600">Software Engineer  ·  Head of Content  ·  Applied ML Builder</text>
+
+    <!-- Grounding Meta Lines -->
+    <text x="48" y="172" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">B.Sc. CSE (Software Engineering) @ AIUB  ·  Founder @ DevMuse Studio</text>
+    <text x="48" y="194" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Head of Content @ Incredible Asia (150+ SEO Guides across 16+ Asian Countries)</text>
+
+    <!-- Right-side Recognition Card -->
+    <rect x="836" y="32" width="316" height="166" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="858" y="59" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">RECOGNITION &amp; HONORS</text>
+    <line x1="858" y1="69" x2="1130" y2="69" stroke="#30363d" stroke-width="1" />
+
+    <circle cx="864" cy="94" r="3.5" fill="#38bdf8" />
+    <text x="877" y="98" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">4th Place — SUST CSE Carnival 2026</text>
+
+    <circle cx="864" cy="122" r="3.5" fill="#6366f1" />
+    <text x="877" y="126" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">EricssonEdge Academia 2026 (1 of 1,000)</text>
+
+    <circle cx="864" cy="150" r="3.5" fill="#0ea5e9" />
+    <text x="877" y="154" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Finalist — BUP CSE Fest 2026</text>
+
+    <circle cx="864" cy="178" r="3.5" fill="#f59e0b" />
+    <text x="877" y="182" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">National Winner — RYZE 2025 (1 of 6)</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="229" rx="14" stroke="#30363d" stroke-width="1" />
+</svg>

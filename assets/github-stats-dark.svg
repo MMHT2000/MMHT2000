@@ -1,0 +1,38 @@
+<svg width="495" height="195" viewBox="0 0 495 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Activity Stats for MMHT2000">
+  <rect x="0.5" y="0.5" width="494" height="194" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+  <rect x="1" y="1" width="493" height="3" rx="1.5" fill="#38bdf8" />
+
+  <text x="24" y="34" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">GitHub Activity Snapshot</text>
+  <text x="471" y="33" text-anchor="end" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">@MMHT2000</text>
+  <line x1="24" y1="45" x2="471" y2="45" stroke="#30363d" stroke-width="1" />
+
+  
+    <g>
+      <text x="24" y="66" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Contributions (1Y)</text>
+      <text x="24" y="90" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">750</text>
+    </g>
+    <g>
+      <text x="184" y="66" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Commits (1Y)</text>
+      <text x="184" y="90" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">701</text>
+    </g>
+    <g>
+      <text x="344" y="66" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Public Repos</text>
+      <text x="344" y="90" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">17</text>
+    </g>
+    <g>
+      <text x="24" y="126" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Active Days (1Y)</text>
+      <text x="24" y="150" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">67</text>
+    </g>
+    <g>
+      <text x="184" y="126" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Longest Streak</text>
+      <text x="184" y="150" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">6 days</text>
+    </g>
+    <g>
+      <text x="344" y="126" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Pull Requests</text>
+      <text x="344" y="150" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">27</text>
+    </g>
+
+  <line x1="24" y1="166" x2="471" y2="166" stroke="#30363d" stroke-width="1" />
+  <text x="24" y="183" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Auto-updated daily via GitHub Actions</text>
+  <text x="471" y="183" text-anchor="end" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Synced 2026-12-07</text>
+</svg>
