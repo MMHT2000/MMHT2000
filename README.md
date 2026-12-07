@@ -9,21 +9,11 @@
 <br /><br />
 
 <p align="center">
-  <a href="https://mmht2000.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-mmht2000.vercel.app-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/mmht2002/">
-    <img src="https://img.shields.io/badge/LinkedIn-mmht2002-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mohaiminul.acc@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mohaiminul.acc%40gmail.com-1F2328?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://incredibleasia.org/">
-    <img src="https://img.shields.io/badge/Editorial-Incredible%20Asia-0F766E?style=flat-square&logo=wordpress&logoColor=white" alt="Incredible Asia" />
-  </a>
-  <a href="https://buymeacoffee.com/MMHT2000">
-    <img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" />
-  </a>
+  <a href="https://mmht2000.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-mmht2000.vercel.app-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mmht2002/"><img src="https://img.shields.io/badge/LinkedIn-mmht2002-0A66C2?style=flat-square&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mohaiminul.acc@gmail.com"><img src="https://img.shields.io/badge/Email-mohaiminul.acc%40gmail.com-1F2328?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://incredibleasia.org/"><img src="https://img.shields.io/badge/Editorial-Incredible%20Asia-0F766E?style=flat-square&logo=wordpress&logoColor=white" alt="Incredible Asia" /></a>
+  <a href="https://buymeacoffee.com/MMHT2000"><img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" /></a>
 </p>
 
 </div>

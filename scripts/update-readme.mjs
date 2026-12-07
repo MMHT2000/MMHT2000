@@ -385,6 +385,11 @@ function renderLanguagesSvg(themeKey, languages, syncedDate) {
 `;
 }
 
+const REPO_LABELS = {
+  'Fusel-A-Fuel-Supply-Intelligence-and-Resilience-Platform': 'Fusel',
+  'CG-Project-AIUB-KLCC-Seprated': 'KLCC-CG-Simulation',
+};
+
 function buildRecentActivityMarkdown(repos) {
   const recent = repos
     .filter((r) => !EXCLUDED_FROM_RECENT_ACTIVITY.has(r.name.toLowerCase()))
@@ -397,10 +402,11 @@ function buildRecentActivityMarkdown(repos) {
   ];
 
   for (const repo of recent) {
+    const label = REPO_LABELS[repo.name] || repo.name;
     const lang = repo.primaryLanguage?.name || 'Multi-Stack';
-    const pushed = formatShortDate(repo.pushedAt);
+    const pushed = formatShortDate(repo.pushedAt).replace(/-/g, '\u2011');
     const summary = (REPO_SUMMARIES[repo.name] || repo.description || 'Open-source software repository').replace(/\|/g, '\\|');
-    lines.push(`| **[${repo.name}](${repo.url})** | \`${lang}\` | \`${pushed}\` | ${summary} |`);
+    lines.push(`| **[${label}](${repo.url})** | \`${lang}\` | \`${pushed}\` | ${summary} |`);
   }
 
   return lines.join('\n');
