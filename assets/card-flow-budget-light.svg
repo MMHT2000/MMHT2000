@@ -1,0 +1,59 @@
+<svg width="585" height="202" viewBox="0 0 585 202" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flow Budget — Personal Finance App">
+  <defs>
+    <clipPath id="card-clip-flow-budget-light">
+      <rect width="585" height="202" rx="12" />
+    </clipPath>
+    <radialGradient id="card-glow-flow-budget-light" cx="96%" cy="6%" r="55%">
+      <stop offset="0%" stop-color="#0d9488" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip-flow-budget-light)">
+    <rect width="585" height="202" fill="#ffffff" />
+    <rect width="585" height="202" fill="url(#card-glow-flow-budget-light)" />
+    <rect x="0" y="0" width="585" height="3.5" fill="#0d9488" />
+
+    <!-- Eyebrow + Right Metric Pill -->
+    <circle cx="29" cy="33" r="3.5" fill="#0d9488" />
+    <text x="41" y="36.5" fill="#0d9488" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">CROSS-PLATFORM MOBILE  ·  LOCAL-FIRST</text>
+
+    <rect x="415" y="21" width="146" height="23" rx="11.5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+    <text x="488" y="35.8" text-anchor="middle" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600">Zero-Knowledge Sync</text>
+
+    <!-- Title & Arrow indicator -->
+    <text x="24" y="75" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20.5" font-weight="700" letter-spacing="-0.3">Flow Budget — Personal Finance App</text>
+    <path d="M551 64 L560 64 L560 73 M559.5 64.5 L549 75" stroke="#6e7781" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- 2-line architectural summary -->
+    <text x="24" y="106" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="400">Offline-first Flutter expense &amp; lending tracker with encrypted</text>
+    <text x="24" y="126" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="400">SQLite storage, PIN/biometric lock, PDF export &amp; Drive backup.</text>
+
+    <!-- Hairline divider -->
+    <line x1="24" y1="143" x2="561" y2="143" stroke="#d0d7de" stroke-width="1" />
+
+    <!-- Tech Stack Tags -->
+    
+    <g>
+      <rect x="24" y="156" width="68" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+      <text x="58" y="171.5" text-anchor="middle" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">Flutter</text>
+    </g>
+    <g>
+      <rect x="100" y="156" width="54" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+      <text x="127" y="171.5" text-anchor="middle" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">Dart</text>
+    </g>
+    <g>
+      <rect x="162" y="156" width="61" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+      <text x="192.5" y="171.5" text-anchor="middle" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">SQLite</text>
+    </g>
+    <g>
+      <rect x="231" y="156" width="81" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+      <text x="271.5" y="171.5" text-anchor="middle" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">Drive API</text>
+    </g>
+    <g>
+      <rect x="320" y="156" width="74" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+      <text x="357" y="171.5" text-anchor="middle" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">fl_chart</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="584" height="201" rx="12" stroke="#d0d7de" stroke-width="1" />
+</svg>

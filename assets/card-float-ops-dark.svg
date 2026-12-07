@@ -1,0 +1,59 @@
+<svg width="585" height="202" viewBox="0 0 585 202" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Float_Ops — MFS Liquidity Engine">
+  <defs>
+    <clipPath id="card-clip-float-ops-dark">
+      <rect width="585" height="202" rx="12" />
+    </clipPath>
+    <radialGradient id="card-glow-float-ops-dark" cx="96%" cy="6%" r="55%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip-float-ops-dark)">
+    <rect width="585" height="202" fill="#0d1117" />
+    <rect width="585" height="202" fill="url(#card-glow-float-ops-dark)" />
+    <rect x="0" y="0" width="585" height="3.5" fill="#34d399" />
+
+    <!-- Eyebrow + Right Metric Pill -->
+    <circle cx="29" cy="33" r="3.5" fill="#34d399" />
+    <text x="41" y="36.5" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">4TH PLACE  ·  SUST CSE CARNIVAL 2026</text>
+
+    <rect x="422" y="21" width="139" height="23" rx="11.5" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="491.5" y="35.8" text-anchor="middle" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600">86–99% ML Accuracy</text>
+
+    <!-- Title & Arrow indicator -->
+    <text x="24" y="75" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20.5" font-weight="700" letter-spacing="-0.3">Float_Ops — MFS Liquidity Engine</text>
+    <path d="M551 64 L560 64 L560 73 M559.5 64.5 L549 75" stroke="#6e7681" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- 2-line architectural summary -->
+    <text x="24" y="106" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="400">Multi-provider liquidity &amp; float decision-support platform for</text>
+    <text x="24" y="126" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="400">bKash, Nagad &amp; Rocket with 5 ML models and deterministic safety.</text>
+
+    <!-- Hairline divider -->
+    <line x1="24" y1="143" x2="561" y2="143" stroke="#30363d" stroke-width="1" />
+
+    <!-- Tech Stack Tags -->
+    
+    <g>
+      <rect x="24" y="156" width="61" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <text x="54.5" y="171.5" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">Python</text>
+    </g>
+    <g>
+      <rect x="93" y="156" width="74" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <text x="130" y="171.5" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">Flask ML</text>
+    </g>
+    <g>
+      <rect x="175" y="156" width="68" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <text x="209" y="171.5" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">Node.js</text>
+    </g>
+    <g>
+      <rect x="251" y="156" width="68" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <text x="285" y="171.5" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">MongoDB</text>
+    </g>
+    <g>
+      <rect x="327" y="156" width="102" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <text x="378" y="171.5" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">Conformal ML</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="584" height="201" rx="12" stroke="#30363d" stroke-width="1" />
+</svg>

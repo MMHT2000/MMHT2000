@@ -1,0 +1,59 @@
+<svg width="585" height="202" viewBox="0 0 585 202" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aali AI — Flood Resilience Command">
+  <defs>
+    <clipPath id="card-clip-aali-ai-dark">
+      <rect width="585" height="202" rx="12" />
+    </clipPath>
+    <radialGradient id="card-glow-aali-ai-dark" cx="96%" cy="6%" r="55%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip-aali-ai-dark)">
+    <rect width="585" height="202" fill="#0d1117" />
+    <rect width="585" height="202" fill="url(#card-glow-aali-ai-dark)" />
+    <rect x="0" y="0" width="585" height="3.5" fill="#f43f5e" />
+
+    <!-- Eyebrow + Right Metric Pill -->
+    <circle cx="29" cy="33" r="3.5" fill="#f43f5e" />
+    <text x="41" y="36.5" fill="#f43f5e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">DISASTER INTELLIGENCE  ·  MULTI-PLATFORM</text>
+
+    <rect x="428" y="21" width="133" height="23" rx="11.5" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="494.5" y="35.8" text-anchor="middle" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600">42-Byte SOS Codec</text>
+
+    <!-- Title & Arrow indicator -->
+    <text x="24" y="75" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20.5" font-weight="700" letter-spacing="-0.3">Aali AI — Flood Resilience Command</text>
+    <path d="M551 64 L560 64 L560 73 M559.5 64.5 L549 75" stroke="#6e7681" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- 2-line architectural summary -->
+    <text x="24" y="106" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="400">Cellular-blackout flood response for Feni with 42-byte Starlink</text>
+    <text x="24" y="126" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="400">D2C / SMPP SOS decoding, Noakhali dialect NLP &amp; SHA-256 ledgers.</text>
+
+    <!-- Hairline divider -->
+    <line x1="24" y1="143" x2="561" y2="143" stroke="#30363d" stroke-width="1" />
+
+    <!-- Tech Stack Tags -->
+    
+    <g>
+      <rect x="24" y="156" width="81" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <text x="64.5" y="171.5" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">NestJS 10</text>
+    </g>
+    <g>
+      <rect x="113" y="156" width="74" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <text x="150" y="171.5" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">React 18</text>
+    </g>
+    <g>
+      <rect x="195" y="156" width="68" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <text x="229" y="171.5" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">Flutter</text>
+    </g>
+    <g>
+      <rect x="271" y="156" width="81" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <text x="311.5" y="171.5" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">SMPP v3.4</text>
+    </g>
+    <g>
+      <rect x="360" y="156" width="102" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <text x="411" y="171.5" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">Gemini Flash</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="584" height="201" rx="12" stroke="#30363d" stroke-width="1" />
+</svg>

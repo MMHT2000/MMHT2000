@@ -1,56 +1,105 @@
-<svg width="1200" height="230" viewBox="0 0 1200 230" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MD. Mohaiminul Haque — Software Engineer, Head of Content, Applied ML Builder">
+<svg width="1200" height="246" viewBox="0 0 1200 246" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MD. Mohaiminul Haque — Software Engineer, Head of Content, Applied ML Builder">
+  <style>
+    @keyframes pulseRing {
+      0% { transform: scale(1); opacity: 0.75; }
+      70% { transform: scale(2.2); opacity: 0; }
+      100% { transform: scale(2.2); opacity: 0; }
+    }
+    @keyframes scanBar {
+      0% { transform: translateX(-360px); }
+      100% { transform: translateX(1240px); }
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .scan-bar { animation: scanBar 5.5s linear infinite; }
+    .cursor { animation: cursorBlink 1.15s steps(1) infinite; }
+    .f1 { animation: fadeUp 0.55s ease-out both; }
+    .f2 { animation: fadeUp 0.55s 0.1s ease-out both; }
+    .f3 { animation: fadeUp 0.55s 0.2s ease-out both; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-ring, .scan-bar, .cursor, .f1, .f2, .f3 { animation: none; }
+    }
+  </style>
   <defs>
-    <clipPath id="banner-clip">
-      <rect width="1200" height="230" rx="14" />
+    <clipPath id="banner-clip-light">
+      <rect width="1200" height="246" rx="14" />
     </clipPath>
     <linearGradient id="accent-bar-light" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0284c7" />
-      <stop offset="55%" stop-color="#6366f1" />
-      <stop offset="100%" stop-color="#0ea5e9" />
+      <stop offset="50%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#059669" />
     </linearGradient>
-    <radialGradient id="glow-light" cx="88%" cy="18%" r="55%">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.12" />
+    <linearGradient id="scan-glow-light" x1="0" y1="0" x2="340" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="glow-light" cx="86%" cy="20%" r="58%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2-light" cx="14%" cy="92%" r="42%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.08" />
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </radialGradient>
   </defs>
 
-  <g clip-path="url(#banner-clip)">
-    <rect width="1200" height="230" fill="#ffffff" />
-    <g opacity="0.55"><line x1="40" y1="0" x2="40" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="88" y1="0" x2="88" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="136" y1="0" x2="136" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="184" y1="0" x2="184" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="232" y1="0" x2="232" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="280" y1="0" x2="280" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="328" y1="0" x2="328" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="376" y1="0" x2="376" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="424" y1="0" x2="424" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="472" y1="0" x2="472" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="520" y1="0" x2="520" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="568" y1="0" x2="568" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="616" y1="0" x2="616" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="664" y1="0" x2="664" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="712" y1="0" x2="712" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="760" y1="0" x2="760" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="808" y1="0" x2="808" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="856" y1="0" x2="856" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="904" y1="0" x2="904" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="952" y1="0" x2="952" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="1000" y1="0" x2="1000" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="1048" y1="0" x2="1048" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="1096" y1="0" x2="1096" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="1144" y1="0" x2="1144" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="1192" y1="0" x2="1192" y2="230" stroke="#eaeef2" stroke-width="1" /><line x1="0" y1="38" x2="1200" y2="38" stroke="#eaeef2" stroke-width="1" /><line x1="0" y1="86" x2="1200" y2="86" stroke="#eaeef2" stroke-width="1" /><line x1="0" y1="134" x2="1200" y2="134" stroke="#eaeef2" stroke-width="1" /><line x1="0" y1="182" x2="1200" y2="182" stroke="#eaeef2" stroke-width="1" /></g>
-    <rect width="1200" height="230" fill="url(#glow-light)" />
-    <rect x="0" y="0" width="1200" height="4" fill="url(#accent-bar-light)" />
+  <g clip-path="url(#banner-clip-light)">
+    <rect width="1200" height="246" fill="#ffffff" />
+    <g opacity="0.5"><line x1="40" y1="0" x2="40" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="88" y1="0" x2="88" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="136" y1="0" x2="136" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="184" y1="0" x2="184" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="232" y1="0" x2="232" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="280" y1="0" x2="280" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="328" y1="0" x2="328" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="376" y1="0" x2="376" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="424" y1="0" x2="424" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="472" y1="0" x2="472" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="520" y1="0" x2="520" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="568" y1="0" x2="568" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="616" y1="0" x2="616" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="664" y1="0" x2="664" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="712" y1="0" x2="712" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="760" y1="0" x2="760" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="808" y1="0" x2="808" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="856" y1="0" x2="856" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="904" y1="0" x2="904" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="952" y1="0" x2="952" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="1000" y1="0" x2="1000" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="1048" y1="0" x2="1048" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="1096" y1="0" x2="1096" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="1144" y1="0" x2="1144" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="1192" y1="0" x2="1192" y2="246" stroke="#eaeef2" stroke-width="1" /><line x1="0" y1="38" x2="1200" y2="38" stroke="#eaeef2" stroke-width="1" /><line x1="0" y1="86" x2="1200" y2="86" stroke="#eaeef2" stroke-width="1" /><line x1="0" y1="134" x2="1200" y2="134" stroke="#eaeef2" stroke-width="1" /><line x1="0" y1="182" x2="1200" y2="182" stroke="#eaeef2" stroke-width="1" /><line x1="0" y1="230" x2="1200" y2="230" stroke="#eaeef2" stroke-width="1" /></g>
+    <rect width="1200" height="246" fill="url(#glow-light)" />
+    <rect width="1200" height="246" fill="url(#glow2-light)" />
 
-    <!-- Eyebrow tag -->
-    <rect x="48" y="32" width="286" height="26" rx="13" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
-    <circle cx="66" cy="45" r="4" fill="#0284c7" />
-    <text x="80" y="49.5" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.7">DHAKA, BANGLADESH  ·  @MMHT2000</text>
+    <!-- Animated top accent rail -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accent-bar-light)" />
+    <rect class="scan-bar" x="0" y="0" width="340" height="4" fill="url(#scan-glow-light)" opacity="0.65" />
+
+    <!-- Live availability status pill -->
+    <g class="f1">
+      <rect x="48" y="32" width="442" height="28" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+      <circle class="pulse-ring" cx="66" cy="46" r="4" fill="#059669" />
+      <circle cx="66" cy="46" r="4" fill="#059669" />
+      <text x="80" y="50.5" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" letter-spacing="0.7">OPEN TO SWE &amp; APPLIED ML ROLES  ·  DHAKA, BD  ·  @MMHT2000</text>
+    </g>
 
     <!-- Primary Display Name -->
-    <text x="48" y="106" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">MD. Mohaiminul Haque</text>
-
-    <!-- Role Subtitle -->
-    <text x="48" y="138" fill="#0284c7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600">Software Engineer  ·  Head of Content  ·  Applied ML Builder</text>
+    <g class="f2">
+      <text x="48" y="110" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.9">MD. Mohaiminul Haque</text>
+      <rect class="cursor" x="48" y="130" width="3.5" height="19" rx="1.75" fill="#0284c7" />
+      <text x="61" y="145" fill="#0284c7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600">Software Engineer  ·  Head of Content  ·  Applied ML Builder</text>
+    </g>
 
     <!-- Grounding Meta Lines -->
-    <text x="48" y="172" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">B.Sc. CSE (Software Engineering) @ AIUB  ·  Founder @ DevMuse Studio</text>
-    <text x="48" y="194" fill="#6e7781" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Head of Content @ Incredible Asia (150+ Guides)  ·  Editorial @ Epic FootSteps</text>
+    <g class="f3">
+      <text x="48" y="182" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">B.Sc. CSE (Software Engineering) @ AIUB  ·  Founder @ DevMuse Studio</text>
+      <text x="48" y="205" fill="#6e7781" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Head of Content @ Incredible Asia (150+ Guides)  ·  Editorial @ Epic FootSteps</text>
+    </g>
 
     <!-- Right-side Recognition Card -->
-    <rect x="836" y="32" width="316" height="166" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
-    <text x="858" y="59" fill="#6e7781" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">RECOGNITION &amp; HONORS</text>
-    <line x1="858" y1="69" x2="1130" y2="69" stroke="#d0d7de" stroke-width="1" />
+    <g class="f2">
+      <rect x="836" y="34" width="316" height="178" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+      <text x="858" y="61" fill="#6e7781" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">RECOGNITION &amp; HONORS</text>
+      <line x1="858" y1="72" x2="1130" y2="72" stroke="#d0d7de" stroke-width="1" />
 
-    <circle cx="864" cy="94" r="3.5" fill="#0284c7" />
-    <text x="877" y="98" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">4th Place — SUST CSE Carnival 2026</text>
+      <circle cx="864" cy="98" r="3.8" fill="#0284c7" />
+      <text x="878" y="102" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">4th Place — SUST CSE Carnival 2026</text>
 
-    <circle cx="864" cy="122" r="3.5" fill="#6366f1" />
-    <text x="877" y="126" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">EricssonEdge Academia 2026 (1 of 1,000)</text>
+      <circle cx="864" cy="128" r="3.8" fill="#4f46e5" />
+      <text x="878" y="132" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">EricssonEdge Academia 2026 (1 of 1,000)</text>
 
-    <circle cx="864" cy="150" r="3.5" fill="#0ea5e9" />
-    <text x="877" y="154" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Finalist — BUP CSE Fest 2026</text>
+      <circle cx="864" cy="158" r="3.8" fill="#059669" />
+      <text x="878" y="162" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Finalist — BUP CSE Fest 2026</text>
 
-    <circle cx="864" cy="178" r="3.5" fill="#f59e0b" />
-    <text x="877" y="182" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">National Winner — RYZE 2025 (1 of 6)</text>
+      <circle cx="864" cy="188" r="3.8" fill="#f59e0b" />
+      <text x="878" y="192" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">National Winner — RYZE 2025 (1 of 6)</text>
+    </g>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="229" rx="14" stroke="#d0d7de" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="1199" height="245" rx="14" stroke="#d0d7de" stroke-width="1" />
 </svg>

@@ -1,0 +1,59 @@
+<svg width="585" height="202" viewBox="0 0 585 202" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IBA Arena — MBA Admission Platform">
+  <defs>
+    <clipPath id="card-clip-iba-arena-light">
+      <rect width="585" height="202" rx="12" />
+    </clipPath>
+    <radialGradient id="card-glow-iba-arena-light" cx="96%" cy="6%" r="55%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip-iba-arena-light)">
+    <rect width="585" height="202" fill="#ffffff" />
+    <rect width="585" height="202" fill="url(#card-glow-iba-arena-light)" />
+    <rect x="0" y="0" width="585" height="3.5" fill="#0284c7" />
+
+    <!-- Eyebrow + Right Metric Pill -->
+    <circle cx="29" cy="33" r="3.5" fill="#0284c7" />
+    <text x="41" y="36.5" fill="#0284c7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">LIVE IN PRODUCTION  ·  PRIVATE REPO</text>
+
+    <rect x="396" y="21" width="165" height="23" rx="11.5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+    <text x="478.5" y="35.8" text-anchor="middle" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600">iba.incredibleasia.org</text>
+
+    <!-- Title & Arrow indicator -->
+    <text x="24" y="75" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20.5" font-weight="700" letter-spacing="-0.3">IBA Arena — MBA Admission Platform</text>
+    <path d="M551 64 L560 64 L560 73 M559.5 64.5 L549 75" stroke="#6e7781" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- 2-line architectural summary -->
+    <text x="24" y="106" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="400">Evidence-based IBA (DU) MBA prep platform with FSRS spaced</text>
+    <text x="24" y="126" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="400">repetition, Bluebook KaTeX runner, and 95% CI readiness modeling.</text>
+
+    <!-- Hairline divider -->
+    <line x1="24" y1="143" x2="561" y2="143" stroke="#d0d7de" stroke-width="1" />
+
+    <!-- Tech Stack Tags -->
+    
+    <g>
+      <rect x="24" y="156" width="88" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+      <text x="68" y="171.5" text-anchor="middle" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">Next.js 16</text>
+    </g>
+    <g>
+      <rect x="120" y="156" width="74" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+      <text x="157" y="171.5" text-anchor="middle" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">React 19</text>
+    </g>
+    <g>
+      <rect x="202" y="156" width="108" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+      <text x="256" y="171.5" text-anchor="middle" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">PostgreSQL 16</text>
+    </g>
+    <g>
+      <rect x="318" y="156" width="61" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+      <text x="348.5" y="171.5" text-anchor="middle" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">Prisma</text>
+    </g>
+    <g>
+      <rect x="387" y="156" width="88" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+      <text x="431" y="171.5" text-anchor="middle" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">Gemini 3.8</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="584" height="201" rx="12" stroke="#d0d7de" stroke-width="1" />
+</svg>
