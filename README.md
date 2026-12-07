@@ -94,12 +94,12 @@ I build full-stack web platforms, desktop applications (.NET / Java), mobile app
 <!-- AUTO-ACTIVITY:START -->
 | Repository | Primary Stack | Last Updated | Summary |
 | :--- | :--- | :--- | :--- |
-| **[Aali-AI](https://github.com/MMHT2000/Aali-AI)** | `TypeScript` | `2026-10-18` | Human-in-the-loop flood disaster intelligence with 42-byte Starlink/SMPP SOS packets & Gemini Flash dialect NLP |
-| **[Whack-Hasina](https://github.com/MMHT2000/Whack-Hasina)** | `HTML` | `2026-10-12` | Browser arcade game with procedural 8-bit Web Audio API synthesizer and boss arenas |
-| **[ASM-Studio-2026](https://github.com/MMHT2000/ASM-Studio-2026)** | `TypeScript` | `2026-10-12` | Modern Intel 8086 Microprocessor IDE, visual hardware simulator & multi-LLM tutor (Web + Electron) |
-| **[Fusel-A-Fuel-Supply-Intelligence-and-Resilience-Platform](https://github.com/MMHT2000/Fusel-A-Fuel-Supply-Intelligence-and-Resilience-Platform)** | `TypeScript` | `2026-09-29` | BUP CSE Fest 2026 Finalist — National fuel network resilience & linear-programming allocation platform |
-| **[Law-Firm-Simulation](https://github.com/MMHT2000/Law-Firm-Simulation)** | `Java` | `2026-07-18` | Enterprise Java Swing + MySQL law firm operations simulation with Admin, Lawyer, and Client portals |
-| **[NoteBasket](https://github.com/MMHT2000/NoteBasket)** | `C#` | `2026-07-17` | C# .NET Framework Windows Forms academic note-sharing desktop platform with SQL Server & 5-tier RBAC |
+| **[Aali-AI](https://github.com/MMHT2000/Aali-AI)** | `TypeScript` | `2026‑10‑18` | Human-in-the-loop flood disaster intelligence with 42-byte Starlink/SMPP SOS packets & Gemini Flash dialect NLP |
+| **[Whack-Hasina](https://github.com/MMHT2000/Whack-Hasina)** | `HTML` | `2026‑10‑12` | Browser arcade game with procedural 8-bit Web Audio API synthesizer and boss arenas |
+| **[ASM-Studio-2026](https://github.com/MMHT2000/ASM-Studio-2026)** | `TypeScript` | `2026‑10‑12` | Modern Intel 8086 Microprocessor IDE, visual hardware simulator & multi-LLM tutor (Web + Electron) |
+| **[Fusel](https://github.com/MMHT2000/Fusel-A-Fuel-Supply-Intelligence-and-Resilience-Platform)** | `TypeScript` | `2026‑09‑29` | BUP CSE Fest 2026 Finalist — National fuel network resilience & linear-programming allocation platform |
+| **[Law-Firm-Simulation](https://github.com/MMHT2000/Law-Firm-Simulation)** | `Java` | `2026‑07‑18` | Enterprise Java Swing + MySQL law firm operations simulation with Admin, Lawyer, and Client portals |
+| **[NoteBasket](https://github.com/MMHT2000/NoteBasket)** | `C#` | `2026‑07‑17` | C# .NET Framework Windows Forms academic note-sharing desktop platform with SQL Server & 5-tier RBAC |
 <!-- AUTO-ACTIVITY:END -->
 
 ---
@@ -109,7 +109,7 @@ I build full-stack web platforms, desktop applications (.NET / Java), mobile app
 **[Portfolio](https://mmht2000.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/mmht2002/)** · **[Incredible Asia](https://incredibleasia.org/)** · **[Buy Me a Coffee](https://buymeacoffee.com/MMHT2000)**
 
 <!-- AUTO-SYNC:START -->
-<sub>Auto-updated daily via GitHub Actions · Last synced: 2026-12-07 15:36 UTC</sub>
+<sub>Auto-updated daily via GitHub Actions · Last synced: 2026-12-07 15:46 UTC</sub>
 <!-- AUTO-SYNC:END -->
 
 </div>
