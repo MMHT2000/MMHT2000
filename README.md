@@ -122,7 +122,7 @@ I ship full-stack web platforms, desktop suites (.NET / Java), offline-first Flu
 <br />
 
 - **4th Place — SUST CSE Carnival 2026 National Hackathon** (`Jul 2026`) — Built `Float_Ops` multi-provider MFS liquidity platform
-- **EricssonEdge Academia 2026** — Selected as 1 of 1,000 students across 12 countries (module completed, accreditation pending)
+- **[EricssonEdge Academia 3.0](https://www.aiub.edu/aiub-hosts-ericssonedge-academia-30)** (`Nov 2026`) — Selected among **1,000 of ~30,000 regional applicants** across 47 universities (**137 of 541 in Bangladesh**) for Ericsson's 5G, AI, automation & 6G program (module completed, accreditation pending)
 - **Finalist — BUP CSE Fest 2026 National Hackathon** — Built `Fusel` fuel supply resilience & LP allocation platform
 - **National Winner — RYZE (Banglalink) Trivia Contest 2025** — 1 of 6 nationwide; awarded sponsored trip to Malaysia (Kuala Lumpur, Kuching & RWMF 2025; featured in *[The Business Standard](https://www.tbsnews.net/economy/corporates/ryze-campaign-winners-attend-rainforest-world-music-festival-1169116)*)
 - **IT Essentials Certification** — Cisco Networking Academy (`May 2023`)
